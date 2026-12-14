@@ -1,0 +1,1 @@
+Arquivo de exemplo adicionado na branch feature/novo-arquivo.
